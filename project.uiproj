@@ -1,0 +1,6 @@
+{
+  "Name": "PrestaShopDemo",
+  "ProjectType": "Tests",
+  "Description": "Group 1 libs project",
+  "MainFile": "Main.xaml"
+}
